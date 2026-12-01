@@ -147,5 +147,3 @@ git add .
 git commit -m "demo testes de mutacao"
 git push
 ```
-
-Se quiser, no próximo passo eu já te deixo esse `mutation.html` pronto para hospedar no GitHub Pages e seus colegas verem sem instalar nada.
